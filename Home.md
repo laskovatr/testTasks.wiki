@@ -35,6 +35,8 @@ z с двойной точностью
 7. Вставьте в таблицу test_point записи (1,1,1,0,0), (2,1,0,1,0), (3,1,0,0,1)
 8. Выберете вторую запись из таблицы test_point
 ## Решение
+https://github.com/laskovatr/testTasks/blob/main/sqlTask.sql
+
 
 # Задание 3
 1. Установите в PostgreSQL расширение PostGIS
