@@ -19,8 +19,6 @@ https://github.com/laskovatr/testTasks/blob/main/main.cpp
 
 [testTask.exe.txt](https://github.com/laskovatr/testTasks/files/10884488/testTask.exe.txt) - удалить .txt и файл станет ехе-шкой. Просто так ехе-формат сюда не грузился.
 
-ДОДЕЛАТЬ
-
 # Задание 2
 1. Создайте схему бд geo_test
 2. В схеме geo_test создайте таблицу test_point с
