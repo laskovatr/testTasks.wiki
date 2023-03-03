@@ -3,7 +3,9 @@
 
 ## Решение
 https://github.com/laskovatr/testTasks/blob/main/geometry.h
+
 https://github.com/laskovatr/testTasks/blob/main/geometry.cpp
+
 https://github.com/laskovatr/testTasks/blob/main/main.cpp
 
 Я немного сначала запутался с осями координат. Поэтому ось Х смотрит вправо от наблюдателя, ось У вверх, ось Z от наблюдателя вперед. Также я предположил, что если точка находится непосредственно на плоскости треугольника, то она НЕ видна.
